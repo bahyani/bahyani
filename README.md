@@ -1,5 +1,5 @@
 
-# 👋 Hey Everyone, I'm Ikenna Emmanuel Iwu
+# Hey Everyone, I'm Ikenna Emmanuel Iwu
 
 <h3 align="center">Software Engineer · Backend Developer · Cloud & DevOps Enthusiast</h3>
 
@@ -22,7 +22,7 @@
 
 ---
 
-# 👨‍💻 About Me
+# About Me
 
 <p>
   <img src="https://img.shields.io/badge/NAME-IKENNA%20EMMANUEL%20IWU-2563EB?style=for-the-badge" />
